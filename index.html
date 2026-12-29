@@ -1,170 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de Tobías Osaran — programación, edición de video y contenido digital." id="metaDescription">
-  <title>Tobías Osaran — Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d16">
+<meta name="description" content="ISHULII — Streamer de variedad. Counter-Strike como contenido principal.">
+<title>ISHULII — Streamer de variedad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="noise"></div>
-  <header class="topbar">
-    <a class="logo" href="#home" aria-label="Inicio">TO<span>.</span></a>
-    <nav class="nav" aria-label="Navegación principal">
-      <button data-target="home">Inicio</button>
-      <button data-target="about">Sobre mí</button>
-      <button data-target="projects">Proyectos</button>
-      <button data-target="videos">Videos</button>
-      <button data-target="skills">Skills</button>
-      <button data-target="contact">Contacto</button>
-    </nav>
-    <button class="lang" id="langBtn" aria-label="Switch language" type="button">ES / EN</button>
-  </header>
-
-  <main class="track" id="track">
-    <section class="panel hero" id="home">
-      <div class="hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">PORTFOLIO · 2026</p>
-          <h1>Hola, soy<br><span>Tobías Osaran.</span></h1>
-          <p class="hero-text">Estudiante de programación y creador de contenido. Construyo proyectos, edito videos y sigo aprendiendo algo nuevo en cada etapa.</p>
-          <div class="hero-actions">
-            <button class="primary" data-target="projects">Explorar portfolio <span>→</span></button>
-            <button class="ghost" data-target="videos">Ver mis videos</button>
-          </div>
-        </div>
-        <div class="hero-art reveal">
-          <div class="orb"></div>
-          <div class="code-card">
-            <div class="dots"><i></i><i></i><i></i></div>
-            <span>01</span>
-            <p>code<span>()</span> + create<span>()</span></p>
-            <small>always learning_</small>
-          </div>
-        </div>
-      </div>
-      <div class="scroll-hint">DESLIZÁ PARA EXPLORAR <span>→</span></div>
-    </section>
-
-    <section class="panel about" id="about">
-      <div class="section-number">01</div>
-      <div class="section-content">
-        <p class="eyebrow">SOBRE MÍ</p>
-        <h2>Programar.<br><span>Crear.</span><br>Mejorar.</h2>
-        <div class="about-copy">
-          <p>Mi nombre es Tobías Osaran. Soy estudiante de la Tecnicatura Universitaria en Programación (TUP) en la UTN.</p>
-          <p>Me interesa el desarrollo de software, la lógica, el código limpio y resolver problemas de forma práctica.</p>
-          <p>Fuera de la programación también trabajo con contenido digital, especialmente edición de videos cortos para redes sociales.</p>
-        </div>
-      </div>
-      <div class="about-side">
-        <div class="stat"><strong>UTN</strong><span>TUP · Programación</span></div>
-        <div class="stat"><strong>C#</strong><span>.NET · POO</span></div>
-        <div class="stat"><strong>Python</strong><span>Aplicaciones · Lógica</span></div>
-        <div class="stat"><strong>Video</strong><span>Short-form · CapCut</span></div>
-      </div>
-    </section>
-
-    <section class="panel projects" id="projects">
-      <div class="section-number">02</div>
-      <div class="section-content wide">
-        <p class="eyebrow">PROYECTOS ACTUALES</p>
-        <h2>Lo que estoy<br><span>haciendo.</span></h2>
-        <div class="project-row">
-          <article class="project-card featured">
-            <div class="card-index">01</div>
-            <div class="project-icon">⌘</div>
-            <h3>Programación</h3>
-            <p>Proyectos académicos y personales mientras avanzo en la Tecnicatura Universitaria en Programación.</p>
-            <div class="tags"><span>Python</span><span>C#</span><span>.NET</span><span>HTML/CSS</span></div>
-          </article>
-          <article class="project-card">
-            <div class="card-index">02</div>
-            <div class="project-icon">▶</div>
-            <h3>Edición de video</h3>
-            <p>Edición de Shorts para mi canal de YouTube y contenido para mi página de Instagram.</p>
-            <div class="tags"><span>CapCut</span><span>Shorts</span><span>Instagram</span><span>YouTube</span></div>
-          </article>
-          <article class="project-card">
-            <div class="card-index">03</div>
-            <div class="project-icon">+</div>
-            <h3>Próximamente</h3>
-            <p>Nuevos proyectos de desarrollo web, herramientas personales y automatización.</p>
-            <div class="tags"><span>Web</span><span>APIs</span><span>Bases de datos</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="panel videos" id="videos">
-      <div class="section-number">03</div>
-      <div class="section-content wide">
-        <div class="video-heading">
-          <div>
-            <p class="eyebrow">EDICIÓN · INSTAGRAM</p>
-            <h2>Mis <span>videos.</span></h2>
-          </div>
-          <p class="video-note">Una selección de Shorts producidos y editados con CapCut.</p>
-        </div>
-        <div class="video-stage">
-          <button class="arrow prev" aria-label="Video anterior">←</button>
-          <div class="video-card">
-            <div class="video-number">01 / 05</div>
-            <div class="video-placeholder">
-              <div class="play-ring">▶</div>
-              <p>Instagram Reel</p>
-            </div>
-            <div class="video-meta">
-              <div>
-                <span>SHORT-FORM VIDEO</span>
-                <h3 id="videoTitle">Reel #01</h3>
-              </div>
-              <a id="videoLink" class="primary small" href="https://www.instagram.com/reel/De4Z67Gz8Wm/" target="_blank" rel="noopener noreferrer">Ver video ↗</a>
-            </div>
-          </div>
-          <button class="arrow next" aria-label="Video siguiente">→</button>
-        </div>
-        <div class="video-dots" id="videoDots"></div>
-      </div>
-    </section>
-
-    <section class="panel skills" id="skills">
-      <div class="section-number">04</div>
-      <div class="section-content">
-        <p class="eyebrow">HABILIDADES</p>
-        <h2>Herramientas<br><span>que uso.</span></h2>
-        <div class="skill-list">
-          <div class="skill"><div><b>Python</b><span>Programación</span></div><div class="bar"><i style="width:76%"></i></div></div>
-          <div class="skill"><div><b>C# / .NET</b><span>POO · Consola</span></div><div class="bar"><i style="width:68%"></i></div></div>
-          <div class="skill"><div><b>HTML / CSS</b><span>Web · GitHub Pages</span></div><div class="bar"><i style="width:74%"></i></div></div>
-          <div class="skill"><div><b>CapCut</b><span>Edición · Shorts</span></div><div class="bar"><i style="width:88%"></i></div></div>
-        </div>
-      </div>
-      <div class="skill-note"><span>01</span><p>Aprender constantemente es parte del proceso.</p></div>
-    </section>
-
-    <section class="panel contact" id="contact">
-      <div class="section-number">05</div>
-      <div class="contact-inner">
-        <p class="eyebrow">CONTACTO</p>
-        <h2>Hablemos de<br><span>lo próximo.</span></h2>
-        <p>Si querés conocer más sobre mis proyectos o mi trabajo de edición, podés encontrarme en mis redes.</p>
-        <div class="contact-links">
-          <a href="https://www.instagram.com/ishuliics/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-          <a href="https://www.youtube.com/@ishulii" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-          <a href="https://www.twitch.tv/ishulii" target="_blank" rel="noopener noreferrer">Twitch ↗</a>
-        </div>
-        <small>© 2026 Tobías Osaran · Portfolio</small>
-      </div>
-    </section>
-  </main>
-
-  <div class="progress"><span id="progressBar"></span></div>
-  <div class="cursor" id="cursor"></div>
-  <script src="script.js"></script>
-</body>
-</html>
+<header class="nav">
+  <a class="logo" href="#inicio">ISHULII<span>.</span></a>
+  <nav><a href="#sobre-mi">Sobre mí</a><a href="#contenido">Contenido</a><a href="#directo">Directo</a><a href="#redes">Redes</a></nav>
+  <a class="nav-cta" href="https://twitch.tv/ishulii" target="_blank" rel="noreferrer">Twitch ↗</a>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-copy">
+    <p class="eyebrow"><i></i> CREADOR DE CONTENIDO</p>
+    <h1>Buenas,<br>soy <em>ISHULII</em><span>.</span></h1>
+    <p class="intro">Streamer de variedad. <b>Counter-Strike es mi contenido principal</b>, pero siempre hay lugar para descubrir y jugar algo nuevo.</p>
+    <div class="actions"><a class="button" href="https://twitch.tv/ishulii" target="_blank" rel="noreferrer">Ver canal de Twitch <b>↗</b></a><a class="quiet-link" href="#contenido">Explorar contenido ↓</a></div>
+    <div class="hero-tags"><span>CS2 · CONTENIDO PRINCIPAL</span><span>VARIEDAD · COMUNIDAD</span></div>
+  </div>
+  <div class="portrait">
+    <div class="portrait-halo"></div><img src="assets/ishulii-foto.webp" alt="Retrato de ISHULII">
+    <div class="photo-caption"><i></i> STREAMER DE VARIEDAD</div>
+  </div>
+  <div class="hero-foot">GAMING&nbsp;&nbsp; / &nbsp;&nbsp;DIRECTOS&nbsp;&nbsp; / &nbsp;&nbsp;COMUNIDAD</div>
+</section>
+<div class="fade"></div>
+<section class="about section" id="sobre-mi">
+  <p class="kicker">01 / SOBRE MÍ</p><div><h2>Un poco de todo.<br><em>Con CS en el centro.</em></h2><p>Me gusta compartir partidas, momentos inesperados y juegos de todo tipo. Counter-Strike tiene un lugar especial en el canal, pero cada directo puede traer algo distinto.</p></div>
+</section>
+<section class="section content" id="contenido">
+  <div class="section-head"><p class="kicker">02 / QUÉ VAS A ENCONTRAR</p><h2>El contenido<span>.</span></h2><p>Un canal, distintos mundos.</p></div>
+  <div class="cards">
+    <article class="game-card main-game"><div class="art cs"><small>CONTENIDO PRINCIPAL</small><strong>CS<span>2</span></strong></div><div class="card-text"><small>01 / COMPETITIVO</small><h3>Counter-Strike</h3><p>Partidas, competitivo y todo lo que rodea al CS.</p></div></article>
+    <article class="game-card"><div class="art roblox"><strong>ROBLOX</strong></div><div class="card-text"><small>02 / EXPERIENCIAS</small><h3>Roblox</h3><p>Experiencias, desafíos y momentos inesperados.</p></div></article>
+    <article class="game-card"><div class="art horror"><strong>?</strong><small>HORROR GAMES</small></div><div class="card-text"><small>03 / VARIEDAD</small><h3>Terror y otros juegos</h3><p>Para cambiar el ritmo y compartir con la comunidad.</p></div></article>
+  </div>
+</section>
+<section class="live section" id="directo">
+  <div class="live-copy"><p class="kicker">03 / ENCUENTRO EN DIRECTO</p><h2>¿Estamos <em>en vivo?</em></h2><p>Entrá al canal para ver el directo, charlar y sumarte a la comunidad.</p><a class="button" href="https://twitch.tv/ishulii" target="_blank" rel="noreferrer">Abrir Twitch ↗</a><small class="integration-note">El estado automático y el reproductor de Twitch se conectarán en la siguiente etapa.</small></div>
+  <a class="live-preview" href="https://twitch.tv/ishulii" target="_blank" rel="noreferrer"><div class="live-top"><span><i></i> CANAL DE TWITCH</span><span>ISHULII ↗</span></div><div class="live-center"><b>▶</b><strong>Tu próximo directo empieza acá.</strong><small>twitch.tv/ishulii</small></div></a>
+</section>
+</main>
+<footer id="redes"><div class="footer-top"><div><a class="logo" href="#inicio">ISHULII<span>.</span></a><p>Streamer de variedad · Counter-Strike como contenido principal.</p></div><div class="socials"><a href="https://twitch.tv/ishulii" target="_blank">TWITCH ↗</a><a href="https://instagram.com/ishulii_" target="_blank">INSTAGRAM ↗</a><a href="https://youtube.com/@ishulii" target="_blank">YOUTUBE ↗</a><a href="https://youtube.com/@ishuliiLOL" target="_blank">ISHULIILOL ↗</a><a href="https://x.com/ISHULII_OFICIAL" target="_blank">X / TWITTER ↗</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> ISHULII</span><a href="#inicio">VOLVER ARRIBA ↑</a></div></footer>
+<script src="script.js"></script>
+</body></html>
