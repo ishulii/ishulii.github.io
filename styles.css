@@ -75,3 +75,4 @@
 @media(prefers-reduced-motion:reduce){.reel-track{animation:none}}
 
 .section-head>p.bio:last-child{max-width:620px;color:#c5bacf;font-size:16px;line-height:1.8}.bio b{color:#fff}
+.contact-socials svg{width:22px;height:22px;fill:currentColor}
