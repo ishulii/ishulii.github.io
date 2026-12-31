@@ -73,3 +73,5 @@
 @media(max-width:1100px){.net-grid{grid-template-columns:repeat(3,118px)}}
 @media(max-width:480px){.net-grid{grid-template-columns:repeat(2,1fr);width:100%}.reel-tile{width:220px;font-size:24px}}
 @media(prefers-reduced-motion:reduce){.reel-track{animation:none}}
+
+.section-head>p.bio:last-child{max-width:620px;color:#c5bacf;font-size:16px;line-height:1.8}.bio b{color:#fff}
