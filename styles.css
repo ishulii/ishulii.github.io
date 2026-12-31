@@ -40,16 +40,13 @@
 .contact-form>small{display:none}
 @media(max-width:760px){.contact{padding:58px 7%}.contact-layout{grid-template-columns:1fr;gap:36px}.contact-copy p{font-size:15px}.desktop-break{display:none}.contact-right h3{font-size:27px}.contact-form{padding:17px}.contact-form textarea{min-height:170px}.contact-socials{gap:13px}}
 
-/* Portfolio de ediciones */
-.edits{padding-top:75px;padding-bottom:95px;background:#0b0a10}
-.edits-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
-.edit-card{min-width:0;background:#141119;border:1px solid #ffffff16;border-radius:6px;overflow:hidden}
-.edit-video{position:relative;width:100%;aspect-ratio:9/16;background:#17131d;overflow:hidden}
-.edit-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#17131d}
-.edit-card-caption{padding:14px;display:flex;flex-direction:column;gap:10px}
-.edit-card-caption span{font-size:9px;letter-spacing:1.5px;color:#b895e4}
-.edit-card-caption a{font-size:10px;letter-spacing:.8px;color:#e5dbea}
-.edit-card-caption a:hover{color:#c49aff}
-.edits-note{margin:22px 0 0;color:#817889;font-size:11px}
-@media(max-width:800px){.edits-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}}
-@media(max-width:480px){.edits-grid{grid-template-columns:1fr;max-width:330px;margin:0 auto}.edit-card-caption{padding:12px}}
+/* Portfolio de ediciones: videos limpios, sin tarjetas ni textos auxiliares */
+.edits{padding-top:42px;padding-bottom:48px;background:#0b0a10}
+.edits .section-head{margin-bottom:18px}
+.edits-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:start}
+.edit-card{min-width:0;background:transparent;border:0;border-radius:0;overflow:hidden}
+.edit-video{position:relative;width:100%;aspect-ratio:9/16;background:#0b0a10;overflow:hidden}
+.edit-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#0b0a10}
+.edit-card-caption,.edits-note{display:none}
+@media(max-width:800px){.edits-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+@media(max-width:480px){.edits{padding-top:35px;padding-bottom:40px}.edits-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
