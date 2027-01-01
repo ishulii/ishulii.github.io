@@ -84,3 +84,12 @@
 .brands h2 span{color:#c49aff}
 .brands p{display:inline-block;margin:0;padding:12px 24px;border:1px dashed #c49aff88;border-radius:4px;color:#c7b5d9;font-size:11px;font-weight:800;letter-spacing:3px}
 .brand-logos{display:flex;flex-wrap:wrap;justify-content:center;gap:34px;margin:12px 0 34px}.brand-logos img{border-radius:50%;background:#fff;object-fit:contain}
+
+/* Foto fundida con el fondo */
+.hero{min-height:760px}
+.portrait{position:absolute;top:0;bottom:0;right:0;width:52%;max-width:820px;height:auto;display:block;isolation:isolate;
+-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%,#000 85%,transparent),linear-gradient(180deg,transparent,#000 16%,#000 70%,transparent);-webkit-mask-composite:source-in;
+mask-image:linear-gradient(90deg,transparent,#000 45%,#000 85%,transparent),linear-gradient(180deg,transparent,#000 16%,#000 70%,transparent);mask-composite:intersect}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 42%;border:0;border-radius:0;box-shadow:none;filter:saturate(.75) brightness(.9) contrast(1.05)}
+.portrait:after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,#8b4fd0,#3b1d63);mix-blend-mode:color;opacity:.6}
+@media(max-width:800px){.portrait{position:relative;width:auto;max-width:none;height:520px;margin:10px -8% 0}.portrait img{width:100%;height:100%}}
