@@ -1,6 +1,6 @@
 // ===== EDITÁ ACÁ =====
 // Seguidores de cada red, en números sin puntos (ej: 1500). null = sin cargar.
-const followers = { twitch: 419, youtube: 152, youtubeLol: 9, tiktok: 14, instagram: 1902, x: 13 };
+const followers = { twitch: 419, youtube: 152, youtubeLol: 9, tiktok: 14, instagram: 1964, x: 13 };
 // Videos de la cinta: pegá acá los links de YouTube
 const videos = [
   'https://www.youtube.com/watch?v=PzSwESU93pw&t=12s',
