@@ -28,6 +28,14 @@ const count = row => followers[row.querySelector('[data-followers]').dataset.fol
 const rows = [...score.children].sort((a, b) => count(b) - count(a));
 rows.forEach(row => row.querySelector('i').style.width = Math.max(2, count(row) / count(rows[0]) * 100) + '%');
 score.append(...rows);
+rows.forEach(row => row.querySelector('.score-name').dataset.count = row.querySelector('strong').textContent);
+// Copias para que la banda sea continua
+for (let i = 0; i < 3; i++) score.append(...rows.map(row => {
+  const copy = row.cloneNode(true);
+  copy.tabIndex = -1;
+  copy.setAttribute('aria-hidden', 'true');
+  return copy;
+}));
 
 const videoTile = (url, number) => {
   const id = url.match(/(?:v=|shorts\/)([\w-]{11})/)[1];

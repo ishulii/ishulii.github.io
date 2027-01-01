@@ -95,3 +95,15 @@ mask-image:linear-gradient(90deg,transparent,#000 45%,#000 85%,transparent),line
 .portrait:after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,#8b4fd0,#3b1d63);mix-blend-mode:color;opacity:.6}
 @media(max-width:800px){.portrait{position:relative;width:auto;max-width:none;height:520px;margin:10px -8% 0}.portrait img{width:100%;height:100%}}
 .hero .intro{font-size:19px;color:#e0d5eb}
+
+/* Redes en banda continua */
+.board{max-width:none;padding:0}
+.score-window{overflow:hidden;border-block:1px solid #ffffff14;text-align:left}
+.score{flex-direction:row;width:max-content;animation:reel 40s linear infinite}
+.score-window:hover .score,.score-window:focus-within .score{animation-play-state:paused}
+.score-row{flex:none;gap:14px;padding:26px 38px;border:0}
+.score-row svg{width:30px;height:30px}
+.score-name{flex-direction:column;gap:0;flex:none}
+.score-row strong{order:-1;display:none}
+.score-name:before{content:attr(data-count);font:700 28px 'Space Grotesk'}
+@media(prefers-reduced-motion:reduce){.score{animation:none;width:auto;flex-wrap:wrap;justify-content:center}.score-row[aria-hidden]{display:none}}
