@@ -53,23 +53,19 @@
 
 /* Redes */
 .networks{background:#0b0a10;padding:80px 0 60px;overflow:hidden;scroll-margin-top:78px}
-.board{max-width:860px;margin:0 auto;padding:0 5%}
-.board h2{font:700 clamp(34px,4vw,52px)/1.1 'Space Grotesk';letter-spacing:-2px;margin:0}
+.board{max-width:620px;margin:0 auto;padding:0 6%;text-align:center}
+.board h2{font:700 clamp(32px,4vw,46px)/1.1 'Space Grotesk';letter-spacing:-1.5px;margin:0}
 .board h2 span{color:#c49aff}
-.total{margin:12px 0 28px;color:#aaa3b1;font-size:14px}
-.total strong{font:700 30px 'Space Grotesk';color:#c49aff;margin-right:6px}
-.score{counter-reset:puesto;border-top:2px solid #c49aff}
-.score-row{counter-increment:puesto;display:grid;grid-template-columns:34px 24px 170px 1fr 70px;align-items:center;gap:14px;padding:15px 14px;border-bottom:1px solid #ffffff12;transition:background .2s}
-.score-row:before{content:'#' counter(puesto);font:700 14px 'Space Grotesk';color:#8f8499}
-.score-row:first-child{background:#c49aff14}
-a.score-row:hover{background:#c49aff26}
-.score-row svg{width:22px;height:22px;fill:#fff}
-.score-name{display:flex;flex-direction:column;min-width:0}
-.score-name small{color:#8f8499;font-size:11px;overflow-wrap:anywhere}
-.score-bar{height:6px;background:#ffffff0f}
-.score-bar i{display:block;height:100%;background:linear-gradient(90deg,#7040a8,#c49aff)}
-.score-row strong{font:700 20px 'Space Grotesk';text-align:right}
-@media(max-width:600px){.score-row{grid-template-columns:24px 22px 1fr 60px;gap:10px;padding:13px 6px}.score-bar{display:none}}
+.total{margin:10px 0 30px;color:#aaa3b1;font-size:15px}
+.total strong{color:#c49aff;margin-right:4px}
+.score{display:flex;flex-direction:column;text-align:left}
+.score-row{display:flex;align-items:center;gap:16px;padding:17px 4px;border-bottom:1px solid #ffffff14;transition:color .2s}
+a.score-row:hover{color:#c49aff}
+.score-row svg{width:20px;height:20px;fill:currentColor;flex:none}
+.score-name{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.score-name small{color:#8f8499;font-size:12px}
+.score-bar{display:none}
+.score-row strong{font:600 17px 'Space Grotesk'}
 .reel{margin-top:70px;transform:rotate(3deg) scale(1.06);display:grid;gap:22px;padding:25px 0}
 .reel-track{display:flex;width:max-content;animation:reel 56s linear infinite}
 .reel-row:nth-child(2) .reel-track{animation-direction:reverse}
@@ -99,16 +95,3 @@ mask-image:linear-gradient(90deg,transparent,#000 45%,#000 85%,transparent),line
 .portrait:after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,#8b4fd0,#3b1d63);mix-blend-mode:color;opacity:.6}
 @media(max-width:800px){.portrait{position:relative;width:auto;max-width:none;height:520px;margin:10px -8% 0}.portrait img{width:100%;height:100%}}
 .hero .intro{font-size:19px;color:#e0d5eb}
-
-/* Marcador como inventario */
-.board{max-width:940px}
-.score{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border:0}
-.score-row,.score-row:first-child{--tono:#c49aff;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:18px;min-height:210px;border:0;border-bottom:4px solid var(--tono);border-radius:6px;background:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--tono) 28%,transparent),transparent 65%),#17131f}
-.score-row:nth-child(1){--tono:#ffd04a}.score-row:nth-child(2){--tono:#eb4b4b}.score-row:nth-child(3){--tono:#d32ce6}
-.score-row:nth-child(4),.score-row:nth-child(5){--tono:#8847ff}.score-row:nth-child(6){--tono:#4b69ff}
-.score-row:before{content:none}
-.score-row svg{width:64px;height:64px;align-self:center;margin:8px 0 16px}
-.score-bar{display:none}
-.score-row strong{order:3;font-size:30px;text-align:left}
-a.score-row:hover{transform:translateY(-5px);background-color:#221b2e}
-@media(max-width:600px){.score{grid-template-columns:repeat(2,1fr)}.score-row{min-height:190px;padding:13px}.score-row svg{width:48px;height:48px}}
