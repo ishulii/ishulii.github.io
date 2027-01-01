@@ -99,3 +99,16 @@ mask-image:linear-gradient(90deg,transparent,#000 45%,#000 85%,transparent),line
 .portrait:after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,#8b4fd0,#3b1d63);mix-blend-mode:color;opacity:.6}
 @media(max-width:800px){.portrait{position:relative;width:auto;max-width:none;height:520px;margin:10px -8% 0}.portrait img{width:100%;height:100%}}
 .hero .intro{font-size:19px;color:#e0d5eb}
+
+/* Marcador como inventario */
+.board{max-width:940px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border:0}
+.score-row,.score-row:first-child{--tono:#c49aff;display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:18px;min-height:210px;border:0;border-bottom:4px solid var(--tono);border-radius:6px;background:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--tono) 28%,transparent),transparent 65%),#17131f}
+.score-row:nth-child(1){--tono:#ffd04a}.score-row:nth-child(2){--tono:#eb4b4b}.score-row:nth-child(3){--tono:#d32ce6}
+.score-row:nth-child(4),.score-row:nth-child(5){--tono:#8847ff}.score-row:nth-child(6){--tono:#4b69ff}
+.score-row:before{content:none}
+.score-row svg{width:64px;height:64px;align-self:center;margin:8px 0 16px}
+.score-bar{display:none}
+.score-row strong{order:3;font-size:30px;text-align:left}
+a.score-row:hover{transform:translateY(-5px);background-color:#221b2e}
+@media(max-width:600px){.score{grid-template-columns:repeat(2,1fr)}.score-row{min-height:190px;padding:13px}.score-row svg{width:48px;height:48px}}
