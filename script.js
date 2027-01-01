@@ -22,6 +22,13 @@ document.querySelectorAll('[data-followers]').forEach(el => {
 const loaded = Object.values(followers).filter(n => n !== null);
 if (loaded.length) document.getElementById('total-followers').textContent = exact(loaded.reduce((a, b) => a + b, 0));
 
+// Ordena el marcador y dibuja las barras
+const score = document.querySelector('.score');
+const count = row => followers[row.querySelector('[data-followers]').dataset.followers] || 0;
+const rows = [...score.children].sort((a, b) => count(b) - count(a));
+rows.forEach(row => row.querySelector('i').style.width = Math.max(2, count(row) / count(rows[0]) * 100) + '%');
+score.append(...rows);
+
 const videoTile = (url, number) => {
   const id = url.match(/(?:v=|shorts\/)([\w-]{11})/)[1];
   const link = document.createElement('a');
