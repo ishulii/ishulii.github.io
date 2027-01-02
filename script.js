@@ -9,7 +9,8 @@ const videos = [
   'https://www.youtube.com/shorts/n1MWkwTfAq8',
   'https://www.youtube.com/shorts/C-KasD3W-Ww',
   'https://www.youtube.com/shorts/6XLvII2Y6jo',
-  'https://www.youtube.com/shorts/dwtTtuydvlM'
+  'https://www.youtube.com/shorts/dwtTtuydvlM',
+  'https://youtu.be/1w01g9P_Img'
 ];
 
 const short = n => n >= 1e6 ? +(n / 1e6).toFixed(1) + 'M' : n >= 1e3 ? +(n / 1e3).toFixed(1) + 'K' : String(n);
@@ -23,7 +24,7 @@ const loaded = Object.values(followers).filter(n => n !== null);
 if (loaded.length) document.getElementById('total-followers').textContent = exact(loaded.reduce((a, b) => a + b, 0));
 
 const videoTile = (url, number) => {
-  const id = url.match(/(?:v=|shorts\/)([\w-]{11})/)[1];
+  const id = url.match(/(?:v=|shorts\/|youtu\.be\/)([\w-]{11})/)[1];
   const link = document.createElement('a');
   link.className = 'reel-tile';
   link.href = url;
