@@ -94,13 +94,3 @@ mask-image:linear-gradient(90deg,transparent,#000 45%,#000 85%,transparent),line
 .portrait:after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,#8b4fd0,#3b1d63);mix-blend-mode:color;opacity:.6}
 @media(max-width:800px){.portrait{position:relative;width:auto;max-width:none;height:520px;margin:10px -8% 0}.portrait img{width:100%;height:100%}}
 .hero .intro{font-size:19px;color:#e0d5eb}
-
-/* Ediciones */
-.my-edits{text-align:center;scroll-margin-top:78px}
-.my-edits h2{font:700 clamp(30px,4vw,48px)/1.15 'Space Grotesk';letter-spacing:-1px;margin:0 0 30px}
-.my-edits h2 span{color:#c49aff}
-.edit-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
-.edit-video{position:relative;width:min(100%,520px);aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#5a337d,#1b1326);transition:transform .2s}
-.edit-video:hover{transform:translateY(-5px)}
-.edit-video img{width:100%;height:100%;object-fit:cover;display:block}
-.edit-video:after{content:'▶';position:absolute;inset:0;margin:auto;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#000a;color:#fff;font-size:20px}
