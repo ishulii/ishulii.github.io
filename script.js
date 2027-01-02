@@ -9,8 +9,7 @@ const videos = [
   'https://www.youtube.com/shorts/n1MWkwTfAq8',
   'https://www.youtube.com/shorts/C-KasD3W-Ww',
   'https://www.youtube.com/shorts/6XLvII2Y6jo',
-  'https://www.youtube.com/shorts/dwtTtuydvlM',
-  'https://youtu.be/1w01g9P_Img'
+  'https://www.youtube.com/shorts/dwtTtuydvlM'
 ];
 
 const short = n => n >= 1e6 ? +(n / 1e6).toFixed(1) + 'M' : n >= 1e3 ? +(n / 1e3).toFixed(1) + 'K' : String(n);
